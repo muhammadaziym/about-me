@@ -46,8 +46,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saydaliyevmmm-cmyk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saydaliyevmmm-cmyk&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=muhammadaziym&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadaziym&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -58,7 +58,7 @@
   <a href="https://t.me/Muhammadaziym">
     <img src="https://img.shields.io/badge/Telegram-@Muhammadaziym-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="https://github.com/saydaliyevmmm-cmyk">
-    <img src="https://img.shields.io/badge/GitHub-saydaliyevmmm--cmyk-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/muhammadaziym">
+    <img src="https://img.shields.io/badge/GitHub-muhammadaziym-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>

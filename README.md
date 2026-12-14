@@ -30,6 +30,7 @@
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
+| **🎓 Start21 — Level 3 Course** | Interactive B1–B2 English learning PWA featuring 24 structured lessons, simplified grammar guides, and 300+ practice quizzes. | `HTML5` `CSS3` `JS` `PWA` `Netlify` | [Live Demo](https://deluxe-klepon-0ac84b.netlify.app) |
 | **🍔 Shams Burger Delivery** | Online ordering web app for a local cafe with GPS location sharing, admin panel, and instant Telegram bot notifications. | `Web App` `Telegram API` `GPS` | [Live Demo](https://shams-burger-delivery-hub.lovable.app) |
 | **⚡ BiteSwift Template** | Multi-language (UZ/RU/EN) responsive HTML5 template built for fast-food and delivery businesses with Maps integration. | `HTML5` `CSS3` `JS` `Maps` | [Live Demo](https://biteswift-html5-template.netlify.app) |
 | **🤖 Telegram Bots & Mini Apps** | Interactive two-player games (Neon X-O), personal cloud storage utilities, and automated notification systems. | `Python` `SQLite` `Vercel` | [GitHub](https://github.com/muhammadaziym) |

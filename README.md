@@ -1,5 +1,9 @@
-<h1 align="center">Hi 👋, I'm Muhammadaziym Saydaliyev</h1>
-<h3 align="center">IT Student @ Namangan Technology University • Web, Telegram Bots & Automation</h3>
+<div align="center">
+
+<!-- Header Banner / Typing Animation -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammadaziym+Saydaliyev;Full-Stack+Web+%26+Telegram+Bot+Developer;IT+Student+%40+Namangan+Technology+University" alt="Typing SVG" />
+</a>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Namangan%2C%20Uzbekistan-0A66C2?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location" />
@@ -7,58 +11,20 @@
   <img src="https://img.shields.io/badge/IELTS%20Goal-Band%208.0-0F766E?style=for-the-badge&logo=book-open&logoColor=white" alt="IELTS" />
 </p>
 
+</div>
+
 ---
 
 ### 👨‍💻 About Me
 
-- 🎓 Studying **Information Systems and Technologies** at Namangan Technology University (graduating in **2027**).
-- 💻 Building modern **web applications, HTML5 templates, and Telegram bots** with a focus on speed, clean UX, and practical automation.
-- 🏪 Digitizing local businesses and creating reusable templates and bot workflows for real-world use.
-- 📚 Actively sharpening **English & IELTS** skills while practicing algorithms, discrete math, and Python.
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Muhammadaziym Saydaliyev"
+        self.role = "Web & Telegram Bot Developer"
+        self.education = "Information Systems & Technologies @ NamTU (2027)"
+        self.focus = ["Web Apps", "Telegram Bots & Mini Apps", "Business Automation"]
+        self.currently_learning = ["Advanced Algorithms", "System Design", "IELTS (Target: 8.0)"]
 
----
-
-### 🛠️ Tech Stack & Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bots" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-</p>
-
----
-
-### 🚀 Featured Focus Areas
-
-- **Web & Templates:** Responsive landing pages, fast-food & delivery templates, and interactive web apps.
-- **Telegram Bots & Mini Apps:** Order notifications, admin workflows, cloud storage utilities, and interactive mini apps.
-- **Algorithms & Problem Solving:** Python implementations for discrete math, cryptography basics, and custom numeral systems.
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammadaziym&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadaziym&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### 📫 Connect With Me
-
-<p align="left">
-  <a href="https://t.me/Muhammadaziym">
-    <img src="https://img.shields.io/badge/Telegram-@Muhammadaziym-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="https://github.com/muhammadaziym">
-    <img src="https://img.shields.io/badge/GitHub-muhammadaziym-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+    def say_hi(self):
+        print("Thanks for dropping by! Let's build something practical and fast.")

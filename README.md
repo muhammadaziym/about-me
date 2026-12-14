@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Zamonaviy va ixcham Typing Animation -->
+<!-- Zamonaviy Typing Animation -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=24&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&height=45&lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammadaziym+Saydaliyev;Full-Stack+Web+%26+Telegram+Bot+Developer;IT+Student+%40+Namangan+Technology+University" alt="Typing SVG" />
 </a>
@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/Namangan%2C%20Uzbekistan-0A66C2?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location" />
   <img src="https://img.shields.io/badge/Class%20of%202027-1E293B?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="Graduation" />
   <img src="https://img.shields.io/badge/IELTS%20Goal-Band%208.0-0F766E?style=for-the-badge&logo=book-open&logoColor=white" alt="IELTS" />
+  <img src="https://komarev.com/ghpvc/?username=muhammadaziym&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
 </div>
@@ -21,6 +22,7 @@
 - 💻 Building modern **web applications, HTML5 templates, and Telegram bots** focused on speed, clean UX, and practical automation.
 - 🏪 Helping local businesses go digital with custom ordering platforms and automated Telegram workflows.
 - 📚 Sharpening **English & IELTS (Target: 8.0)** alongside algorithms, discrete math, and Python development.
+- ⚡ Fun fact: I love turning everyday manual routines into one-click Telegram bots and web apps.
 
 ---
 
@@ -52,6 +54,14 @@
 
 ---
 
+### 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=muhammadaziym&theme=tokyonight&no-frame=true&no-bg=false&margin-w=10&column=6" alt="GitHub Trophies" />
+</div>
+
+---
+
 ### 📊 GitHub Analytics
 
 <div align="center">
@@ -61,6 +71,18 @@
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadaziym&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadaziym&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+</div>
+
+---
+
+### 💡 Random Dev Quote
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 </div>
 
 ---
